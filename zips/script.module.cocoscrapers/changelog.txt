@@ -1,3 +1,6 @@
+[COLOR red][B]Version 1.0.46[/B][/COLOR]
+- Remove the EZTV provider: the site was compromised and its listings now serve Windows malware.
+
 [COLOR red][B]Version 1.0.45[/B][/COLOR]
 - Avoid strptime failures during episode air-date validation that can abort provider searches.
 
